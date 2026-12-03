@@ -1,9 +1,3 @@
-# Customer Survey: Local Mobile Accessories Shops
-
-**8 completed sample response forms**
-
-> Note: These are illustrative sample responses created for practice/document formatting. They are not real collected survey data. Replace them with actual respondents' answers before submitting field-work results.
-
 S.Y.B.C.A. Semester III | CA-231-FP: Field Work | Adsul Computer and Management Institute
 
 The original survey is anonymous; no names or identifying details are included.
